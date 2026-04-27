@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.freetype.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "FTL or GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "freetype2",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "freetype2"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.13.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c1e9dd5aa259d35dc7446776dd6e5e58ec3f1a695d15b063c96f52d9a856e45c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c0a5ce2eaa4c7e221086ca4833ec42a1236457fe279cb395f072d708f743282d"
+        }
+      ],
+      "purl": "pkg:rpm/freetype2@2.13.3-1",
+      "type": "library",
+      "version": "2.13.3-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0550350666d427c74daeb85d5ac7bb353acba5f76956395995311a9c6f063289"
+        }
+      ],
+      "name": "freetype-2.13.3.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://downloads.sourceforge.net/freetype/freetype-2.13.3.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "freetype-2.13.3.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.freetype.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "FTL or GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "freetype2",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "freetype2"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.13.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c1e9dd5aa259d35dc7446776dd6e5e58ec3f1a695d15b063c96f52d9a856e45c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c0a5ce2eaa4c7e221086ca4833ec42a1236457fe279cb395f072d708f743282d"
+        }
+      ],
+      "purl": "pkg:rpm/freetype2@2.13.3-1",
+      "type": "library",
+      "version": "2.13.3-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

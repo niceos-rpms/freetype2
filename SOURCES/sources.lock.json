@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "freetype-2.13.3.tar.xz",
+      "gost12": "8c1af98cc8c55f6e672949b3912065fd1d1035b9445b3cf81a1723b1244a5dc0",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "freetype-2.13.3.tar.xz",
+      "remote_url": "https://downloads.sourceforge.net/freetype/freetype-2.13.3.tar.xz",
+      "sha256": "0550350666d427c74daeb85d5ac7bb353acba5f76956395995311a9c6f063289",
+      "size": 2617564,
+      "token": "https://downloads.sourceforge.net/freetype/freetype-2.13.3.tar.xz",
+      "wanted": "freetype-2.13.3.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "freetype2",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.13.3-1",
+    "name": "freetype2",
+    "release": "1",
+    "version": "2.13.3"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "freetype2.spec",
+    "gost12": "fbfe5e9fc0e4d02307ae26bedc8ee8a80f6527231ab7b9a93eeae2796fc3461b",
+    "preprocessed_sha256": "5f2cc1ca174a709dac8fb485a17e7c7326d6e37aa1e1be5db74ff644d5ea191b",
+    "sha256": "c1e9dd5aa259d35dc7446776dd6e5e58ec3f1a695d15b063c96f52d9a856e45c"
+  }
+}

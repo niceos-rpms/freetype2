@@ -1,0 +1,107 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:freetype2:freetype2:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "bash",
+      "glibc",
+      "libtool",
+      "pkg-config",
+      "zlib-devel"
+    ],
+    "Provides": [
+      "freetype = 2.13.3-1",
+      "freetype-devel = 2.13.3-1",
+      "freetype2-devel = 2.13.3-1"
+    ],
+    "Requires": [
+      "freetype2 = 2.13.3-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/freetype2@2.13.3-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "c0a5ce2eaa4c7e221086ca4833ec42a1236457fe279cb395f072d708f743282d",
+  "metadata_format": 2,
+  "package_dir": "freetype2",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/freetype2.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "freetype-2.13.3.tar.xz",
+        "gost12": "8c1af98cc8c55f6e672949b3912065fd1d1035b9445b3cf81a1723b1244a5dc0",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "freetype-2.13.3.tar.xz",
+        "remote_url": "https://downloads.sourceforge.net/freetype/freetype-2.13.3.tar.xz",
+        "sha256": "0550350666d427c74daeb85d5ac7bb353acba5f76956395995311a9c6f063289",
+        "size": 2617564,
+        "token": "https://downloads.sourceforge.net/freetype/freetype-2.13.3.tar.xz",
+        "wanted": "freetype-2.13.3.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.13.3-1",
+    "gost12": "fbfe5e9fc0e4d02307ae26bedc8ee8a80f6527231ab7b9a93eeae2796fc3461b",
+    "license": "FTL or GPL-2.0-only",
+    "name_tag": "freetype2",
+    "preprocessed_sha256": "5f2cc1ca174a709dac8fb485a17e7c7326d6e37aa1e1be5db74ff644d5ea191b",
+    "release": "1",
+    "sha256": "c1e9dd5aa259d35dc7446776dd6e5e58ec3f1a695d15b063c96f52d9a856e45c",
+    "summary": "FreeType 2 font rendering library",
+    "url": "http://www.freetype.org",
+    "version": "2.13.3"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "downloads.sourceforge.net",
+      "www.freetype.org"
+    ]
+  }
+}
