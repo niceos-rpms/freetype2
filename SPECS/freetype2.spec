@@ -38,6 +38,9 @@ graphics applications and operating systems to display text.
 Summary:        Development files for FreeType 2 library
 Summary(ru):    Разработка приложений с использованием библиотеки FreeType 2
 Requires:       freetype2 = %{version}-%{release}
+Requires:       zlib-devel
+Requires:       libpng-devel
+Requires:       brotli-devel
 Provides:       freetype-devel = %{version}-%{release}
 Provides:       freetype2-devel = %{version}-%{release}
 
